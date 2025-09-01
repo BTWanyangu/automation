@@ -27,7 +27,7 @@ jobs:
 
       - name: Build EXE with PyInstaller
         run: |
-          pyinstaller --onefile main.py
+          pyinstaller --onefile --noconsole automation/main.py
 
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v3
